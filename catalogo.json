@@ -1,0 +1,16 @@
+{
+  "series": [
+    {
+      "id": "serie-teste",
+      "titulo": "Catálogo online funcionando",
+      "tipo": "Donghua",
+      "status": "Em andamento",
+      "categorias": ["Fantasia"],
+      "cor": "#17454A",
+      "sinopse": "Série de teste.",
+      "episodios": [
+        { "temporada": 1, "numero": 1, "titulo": "Teste", "fontes": ["asset:///teste.mp4"] }
+      ]
+    }
+  ]
+}

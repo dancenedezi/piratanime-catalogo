@@ -52,6 +52,34 @@
       "episodios": [
         { "temporada": 1, "numero": 1, "titulo": "Episódio 1", "fontes": ["https://delivery-limit.cuevana19.com/a07c181db62371f0a1234077c0c20102/1e18d4035986db98d5fd5b48bb566120-sd.m3u8?hdnts=exp=1799254706_acl=/a07c181db62371f0a1234077c0c20102/*_hmac=43b1fff5efcfc9975524bdebfe48fb4a70f5dd54d684a8ed38e6bbc2e300bcc7"] }
       ]
+    },
+     {
+      "id": "the-daily-life-of-the-immortal-king",
+      "titulo": "The Daily Life of the Immortal King",
+      "tipo": "Donghua",
+      "status": "Em andamento",
+      "categorias": ["Escolar", "Fantasia", "Aventura", "Comédia"],
+      "cor": "#5A1A20",
+      "capa": "https://image.tmdb.org/t/p/w500/AiUzqwU9Dom6rH1Kt6jRXXGDD7p.jpg",
+      "sinopse": "Como um gênio do cultivo que alcança um novo domínio a cada dois anos desde que ele tinha um ano, Wang Ling é uma existência quase invencível, com proezas muito além de seu controle. Mas agora que ele tem dezesseis anos, ele enfrenta sua maior batalha até agora - o ensino médio. Com um desafio após o outro, seus planos para uma vida discreta no ensino médio parecem cada vez mais distantes…",
+      "episodios": [
+        { "temporada": 1, "numero": 1, "titulo": "Episódio 1", "fontes": ["asset:///teste.mp4"] },
+        { "temporada": 1, "numero": 2, "titulo": "Episódio 2", "fontes": ["asset:///teste.mp4"] },
+        { "temporada": 1, "numero": 3, "titulo": "Episódio 3", "fontes": ["asset:///teste.mp4"] },
+        { "temporada": 1, "numero": 4, "titulo": "Episódio 4", "fontes": ["asset:///teste.mp4"] },
+        { "temporada": 1, "numero": 5, "titulo": "Episódio 5", "fontes": ["asset:///teste.mp4"] },
+        { "temporada": 1, "numero": 6, "titulo": "Episódio 6", "fontes": ["asset:///teste.mp4"] },
+        { "temporada": 1, "numero": 7, "titulo": "Episódio 7", "fontes": ["asset:///teste.mp4"] },
+        { "temporada": 1, "numero": 8, "titulo": "Episódio 8", "fontes": ["asset:///teste.mp4"] },
+        { "temporada": 1, "numero": 9, "titulo": "Episódio 9", "fontes": ["asset:///teste.mp4"] },
+        { "temporada": 1, "numero": 10, "titulo": "Episódio 10", "fontes": ["asset:///teste.mp4"] },
+        { "temporada": 1, "numero": 11, "titulo": "Episódio 11", "fontes": ["asset:///teste.mp4"] },
+        { "temporada": 1, "numero": 12, "titulo": "Episódio 12", "fontes": ["asset:///teste.mp4"] },
+        { "temporada": 1, "numero": 13, "titulo": "Episódio 13", "fontes": ["asset:///teste.mp4"] },
+        { "temporada": 1, "numero": 14, "titulo": "Episódio 14", "fontes": ["asset:///teste.mp4"] },
+        { "temporada": 1, "numero": 15, "titulo": "Episódio 15", "fontes": ["asset:///teste.mp4"] },
+        { "temporada": 2, "numero": 1, "titulo": "Episódio 1", "fontes": ["asset:///teste.mp4"] }
+      ]
     }
   ]
 }

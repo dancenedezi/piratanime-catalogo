@@ -13,6 +13,19 @@
         { "temporada": 1, "numero": 1, "titulo": "Episódio 1", "fontes": ["asset:///teste.mp4"] },
         { "temporada": 1, "numero": 2, "titulo": "Episódio 2", "fontes": ["asset:///teste.mp4"] }
       ]
+    },
+     {
+      "id": "segunda-serie",
+      "titulo": "Segunda série",
+      "tipo": "Anime",
+      "status": "Em andamento",
+      "categorias": ["Comédia"],
+      "cor": "#4A2440",
+      "capa": "capas/segunda-serie.jpg",
+      "sinopse": "Descrição da série.",
+      "episodios": [
+        { "temporada": 1, "numero": 1, "titulo": "Episódio 1", "fontes": ["asset:///teste.mp4"] }
+      ]
     }
   ]
 }

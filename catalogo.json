@@ -1,4 +1,13 @@
 {
+  {
+  "tema": {
+    "fundo": "#100A0B",
+    "menu": "#0A0607",
+    "painel": "#2B1A1D",
+    "destaque": "#FF5A5F",
+    "texto": "#F7F2F2",
+    "texto_secundario": "#C2ABAE"
+  },
   "series": [
     {
       "id": "the-under-gate",

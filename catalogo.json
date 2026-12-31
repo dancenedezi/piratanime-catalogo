@@ -41,16 +41,16 @@
       ]
     },
      {
-      "id": "segunda-serie",
-      "titulo": "Segunda série",
+      "id": "disney-twisted-wonderland",
+      "titulo": "Disney Twisted-Wonderland",
       "tipo": "Anime",
       "status": "Em andamento",
-      "categorias": ["Comédia"],
+      "categorias": ["Escolar", "Fantasia", "Shounen", "Isekai"],
       "cor": "#5A1A20",
-      "capa": "capas/segunda-serie.jpg",
+      "capa": "https://image.tmdb.org/t/p/w185/c9RJoqZktpCQVUiZOhHLyq6Fhwb.jpg",
       "sinopse": "Descrição da série.",
       "episodios": [
-        { "temporada": 1, "numero": 1, "titulo": "Episódio 1", "fontes": ["asset:///teste.mp4"] }
+        { "temporada": 1, "numero": 1, "titulo": "Episódio 1", "fontes": ["https://delivery-limit.cuevana19.com/a07c181db62371f0a1234077c0c20102/1e18d4035986db98d5fd5b48bb566120-sd.m3u8?hdnts=exp=1799254706_acl=/a07c181db62371f0a1234077c0c20102/*_hmac=43b1fff5efcfc9975524bdebfe48fb4a70f5dd54d684a8ed38e6bbc2e300bcc7"] }
       ]
     }
   ]

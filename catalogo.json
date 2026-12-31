@@ -9,8 +9,8 @@
       "cor": "#17454A",
       "sinopse": "Lin Ye, um adolescente de Lanhai, nasceu com a rara habilidade de atrair almas errantes. Seu destino muda ao conhecer Chen Guo, um jovem exorcista talentoso capaz de subjugar essas almas. Juntos, eles ingressam na Academia Huajing, uma organização secreta dedicada a manter o equilíbrio entre o mundo dos humanos e o mundo espiritual. Quando o Portão entre os Reinos está prestes a se abrir e Lanhai enfrenta a destruição total, ele desafia probabilidades avassaladoras, confrontando um clone aparentemente perfeito armado apenas com sua inabalável determinação humana.",
       "episodios": [
-        { "temporada": 1, "numero": 1, "titulo": "Episódio 1", "fontes": ["https://cdn.donghuanosekai.com/s/1798685973.4.7tCp0u1UqJ7tsxG6hITuWDExarosIoOHBmTMQWCBjR8/stream/under-the-gate/season1/01_1080p_6025a7d5.mp4/index.m3u8"] },
-        { "temporada": 1, "numero": 2, "titulo": "Episódio 2", "fontes": ["https://cdn.donghuanosekai.com/s/1798686343.4.2TKXN2CJgW6b_kiXoNE00Cy0BONDaDe_h1ReA0Db2jg/stream/under-the-gate/season1/02_1080p_d9f8e161.mp4/index.m3u8"] }
+        { "temporada": 1, "numero": 1, "titulo": "Episódio 1", "fontes": ["asset:///teste.mp4"] },
+        { "temporada": 1, "numero": 2, "titulo": "Episódio 2", "fontes": ["asset:///teste.mp4"] }
       ]
     }
   ]

@@ -63,7 +63,7 @@
       "capa": "https://image.tmdb.org/t/p/w500/AiUzqwU9Dom6rH1Kt6jRXXGDD7p.jpg",
       "sinopse": "Como um gênio do cultivo que alcança um novo domínio a cada dois anos desde que ele tinha um ano, Wang Ling é uma existência quase invencível, com proezas muito além de seu controle. Mas agora que ele tem dezesseis anos, ele enfrenta sua maior batalha até agora - o ensino médio. Com um desafio após o outro, seus planos para uma vida discreta no ensino médio parecem cada vez mais distantes…",
       "episodios": [
-        { "temporada": 1, "numero": 1, "titulo": "Episódio 1", "fontes": ["http://192.168.56.1:8000/Piratanime/animes/the-daily-life-of-the-immortal-king/t01/ep01.mp4"] },
+        { "temporada": 1, "numero": 1, "titulo": "Episódio 1", "fontes": ["http://192.168.56.1:8000/animes/the-daily-life-of-the-immortal-king/t01/ep01.mp4"] },
         { "temporada": 1, "numero": 2, "titulo": "Episódio 2", "fontes": ["asset:///teste.mp4"] },
         { "temporada": 1, "numero": 3, "titulo": "Episódio 3", "fontes": ["asset:///teste.mp4"] },
         { "temporada": 1, "numero": 4, "titulo": "Episódio 4", "fontes": ["asset:///teste.mp4"] },

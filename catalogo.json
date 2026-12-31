@@ -78,7 +78,18 @@
         { "temporada": 1, "numero": 13, "titulo": "Episódio 13", "fontes": ["asset:///teste.mp4"] },
         { "temporada": 1, "numero": 14, "titulo": "Episódio 14", "fontes": ["asset:///teste.mp4"] },
         { "temporada": 1, "numero": 15, "titulo": "Episódio 15", "fontes": ["asset:///teste.mp4"] },
-        { "temporada": 2, "numero": 1, "titulo": "Episódio 1", "fontes": ["asset:///teste.mp4"] }
+        { "temporada": 2, "numero": 1, "titulo": "Episódio 1", "fontes": ["asset:///teste.mp4"] },
+        { "temporada": 2, "numero": 2, "titulo": "Episódio 2", "fontes": ["asset:///teste.mp4"] },
+        { "temporada": 2, "numero": 3, "titulo": "Episódio 3", "fontes": ["asset:///teste.mp4"] },
+        { "temporada": 2, "numero": 4, "titulo": "Episódio 4", "fontes": ["asset:///teste.mp4"] },
+        { "temporada": 2, "numero": 5, "titulo": "Episódio 5", "fontes": ["asset:///teste.mp4"] },
+        { "temporada": 2, "numero": 6, "titulo": "Episódio 6", "fontes": ["asset:///teste.mp4"] },
+        { "temporada": 2, "numero": 7, "titulo": "Episódio 7", "fontes": ["asset:///teste.mp4"] },
+        { "temporada": 2, "numero": 8, "titulo": "Episódio 8", "fontes": ["asset:///teste.mp4"] },
+        { "temporada": 2, "numero": 9, "titulo": "Episódio 9", "fontes": ["asset:///teste.mp4"] },
+        { "temporada": 2, "numero": 10, "titulo": "Episódio 10", "fontes": ["asset:///teste.mp4"] },
+        { "temporada": 2, "numero": 11, "titulo": "Episódio 11", "fontes": ["asset:///teste.mp4"] },
+        { "temporada": 2, "numero": 12, "titulo": "Episódio 12", "fontes": ["asset:///teste.mp4"] }
       ]
     }
   ]
